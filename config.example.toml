@@ -1,0 +1,20 @@
+obsidian_root = "./testdata/obsidian-vault"
+db_path = "./.lancedb"
+default_top_k = 8
+max_chunk_chars = 1200
+chunk_overlap_chars = 160
+include_globs = ["**/*.md"]
+exclude_globs = [".obsidian/**", "**/.obsidian/**", "**/.trash/**", "**/node_modules/**", "**/.git/**"]
+
+[embedding]
+base_url = "http://127.0.0.1:11434/v1"
+api_key = "ollama"
+model = "bge-m3"
+timeout_seconds = 60
+batch_size = 32
+
+[mcp]
+name = "obsidian-semantic-mcp"
+host = "127.0.0.1"
+port = 8000
+streamable_http_path = "/mcp"

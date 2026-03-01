@@ -1,0 +1,6 @@
+{
+  "base_url": "https://your-openai-compatible-endpoint/v1",
+  "api_key": "sk-xxx",
+  "chat_llm_model": "Qwen/Qwen3-235B-A22B",
+  "embedding_model": "BAAI/bge-m3"
+}

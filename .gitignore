@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local runtime data
+.lancedb/
+.tmp/
+testdata/.runtime/
+showboat/
+
+# Local secrets / temporary verification config
+llm-info.json
+config.toml
